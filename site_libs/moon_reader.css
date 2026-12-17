@@ -733,7 +733,7 @@ h5 span.header {
 }
 .metadata .sidebar.narrow + .right-column,
 .sidebar + .right-column {
-   width: calc(100% - var(--sidebar) - var(--sidebar-margin) + 11px);
+   width: calc(100% - var(--sidebar) - var(--sidebar-margin) - 11px);
   /* width: calc(100% - var(--sidebar) + 5px);*/
 }
 .metadata > .sidebar + .right-column {
@@ -1468,87 +1468,87 @@ html[data-darkreader-scheme="dark"] .sidebar h5 {
    opacity: 0.7;
 }
 
-.sidebar h1[id*=fg] a, .sidebar h2[id*=fg] a, .sidebar h3[id*=fg] a, .sidebar h4[id*=fg] a, .sidebar h5[id*=fg] a,
-.sidebar h1[id*=fg], .sidebar h2[id*=fg], .sidebar h3[id*=fg], .sidebar h4[id*=fg], .sidebar h5[id*=fg] {
+.sidebar h1[id*=class-fg] a, .sidebar h2[id*=class-fg] a, .sidebar h3[id*=class-fg] a, .sidebar h4[id*=class-fg] a, .sidebar h5[id*=class-fg] a,
+.sidebar h1[id*=class-fg]  , .sidebar h2[id*=class-fg]  , .sidebar h3[id*=class-fg]  , .sidebar h4[id*=class-fg]  , .sidebar h5[id*=class-fg] {
    opacity: 0.999 !important;
-   color: var(--sidebar-color); /* indigo */
+   color: var(--sidebar-color);
 }
-.blackout .sidebar h1[id*=fg] a,
-.blackout .sidebar h2[id*=fg] a,
-.blackout .sidebar h3[id*=fg] a,
-.blackout .sidebar h4[id*=fg] a,
-.blackout .sidebar h5[id*=fg] a,
-.blackout .sidebar h1[id*=fg],
-.blackout .sidebar h2[id*=fg],
-.blackout .sidebar h3[id*=fg],
-.blackout .sidebar h4[id*=fg],
-.blackout .sidebar h5[id*=fg],
-.inverse:not(.revert) .sidebar h1[id*=fg] a,
-.inverse:not(.revert) .sidebar h2[id*=fg] a,
-.inverse:not(.revert) .sidebar h3[id*=fg] a,
-.inverse:not(.revert) .sidebar h4[id*=fg] a,
-.inverse:not(.revert) .sidebar h5[id*=fg] a,
-.inverse:not(.revert) .sidebar h1[id*=fg],
-.inverse:not(.revert) .sidebar h2[id*=fg],
-.inverse:not(.revert) .sidebar h3[id*=fg],
-.inverse:not(.revert) .sidebar h4[id*=fg],
-.inverse:not(.revert) .sidebar h5[id*=fg] {
+.blackout .sidebar h1[id*=class-fg] a,
+.blackout .sidebar h2[id*=class-fg] a,
+.blackout .sidebar h3[id*=class-fg] a,
+.blackout .sidebar h4[id*=class-fg] a,
+.blackout .sidebar h5[id*=class-fg] a,
+.blackout .sidebar h1[id*=class-fg],
+.blackout .sidebar h2[id*=class-fg],
+.blackout .sidebar h3[id*=class-fg],
+.blackout .sidebar h4[id*=class-fg],
+.blackout .sidebar h5[id*=class-fg],
+.inverse:not(.revert) .sidebar h1[id*=class-fg] a,
+.inverse:not(.revert) .sidebar h2[id*=class-fg] a,
+.inverse:not(.revert) .sidebar h3[id*=class-fg] a,
+.inverse:not(.revert) .sidebar h4[id*=class-fg] a,
+.inverse:not(.revert) .sidebar h5[id*=class-fg] a,
+.inverse:not(.revert) .sidebar h1[id*=class-fg],
+.inverse:not(.revert) .sidebar h2[id*=class-fg],
+.inverse:not(.revert) .sidebar h3[id*=class-fg],
+.inverse:not(.revert) .sidebar h4[id*=class-fg],
+.inverse:not(.revert) .sidebar h5[id*=class-fg] {
    color: var(--sidebar-select-inverse); /*white #fb7;*/
 }
-.inverse:not(.revert) .sidebar h1[id*=bg][id*=fg] a,
-.inverse:not(.revert) .sidebar h2[id*=bg][id*=fg] a,
-.inverse:not(.revert) .sidebar h3[id*=bg][id*=fg] a,
-.inverse:not(.revert) .sidebar h4[id*=bg][id*=fg] a,
-.inverse:not(.revert) .sidebar h5[id*=bg][id*=fg] a,
-.inverse:not(.revert) .sidebar h1[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h2[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h3[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h4[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h5[id*=bg][id*=fg] {
+.inverse:not(.revert) .sidebar h1[id*=class-bg][id*=class-fg] a,
+.inverse:not(.revert) .sidebar h2[id*=class-bg][id*=class-fg] a,
+.inverse:not(.revert) .sidebar h3[id*=class-bg][id*=class-fg] a,
+.inverse:not(.revert) .sidebar h4[id*=class-bg][id*=class-fg] a,
+.inverse:not(.revert) .sidebar h5[id*=class-bg][id*=class-fg] a,
+.inverse:not(.revert) .sidebar h1[id*=class-bg][id*=class-fg],
+.inverse:not(.revert) .sidebar h2[id*=class-bg][id*=class-fg],
+.inverse:not(.revert) .sidebar h3[id*=class-bg][id*=class-fg],
+.inverse:not(.revert) .sidebar h4[id*=class-bg][id*=class-fg],
+.inverse:not(.revert) .sidebar h5[id*=class-bg][id*=class-fg] {
    color: var(--inverse-accent);
 }                            	
-.sidebar h1[id*=bg][id*=fg] a,
-.sidebar h2[id*=bg][id*=fg] a,
-.sidebar h3[id*=bg][id*=fg] a,
-.sidebar h4[id*=bg][id*=fg] a,
-.sidebar h5[id*=bg][id*=fg] a,
-.sidebar h1[id*=bg][id*=fg],
-.sidebar h2[id*=bg][id*=fg],
-.sidebar h3[id*=bg][id*=fg],
-.sidebar h4[id*=bg][id*=fg],
-.sidebar h5[id*=bg][id*=fg] {
+.sidebar h1[id*=class-bg][id*=class-fg] a,
+.sidebar h2[id*=class-bg][id*=class-fg] a,
+.sidebar h3[id*=class-bg][id*=class-fg] a,
+.sidebar h4[id*=class-bg][id*=class-fg] a,
+.sidebar h5[id*=class-bg][id*=class-fg] a,
+.sidebar h1[id*=class-bg][id*=class-fg],
+.sidebar h2[id*=class-bg][id*=class-fg],
+.sidebar h3[id*=class-bg][id*=class-fg],
+.sidebar h4[id*=class-bg][id*=class-fg],
+.sidebar h5[id*=class-bg][id*=class-fg] {
    color: var(--sidebar-select) !important;
 }
-.blackout .sidebar h1[id*=bg][id*=fg] a,
-.blackout .sidebar h2[id*=bg][id*=fg] a,
-.blackout .sidebar h3[id*=bg][id*=fg] a,
-.blackout .sidebar h4[id*=bg][id*=fg] a,
-.blackout .sidebar h5[id*=bg][id*=fg] a,
-.inverse .sidebar h1[id*=bg][id*=fg] a,
-.inverse .sidebar h2[id*=bg][id*=fg] a,
-.inverse .sidebar h3[id*=bg][id*=fg] a,
-.inverse .sidebar h4[id*=bg][id*=fg] a,
-.inverse .sidebar h5[id*=bg][id*=fg] a {
+.blackout .sidebar h1[id*=class-bg][id*=class-fg] a,
+.blackout .sidebar h2[id*=class-bg][id*=class-fg] a,
+.blackout .sidebar h3[id*=class-bg][id*=class-fg] a,
+.blackout .sidebar h4[id*=class-bg][id*=class-fg] a,
+.blackout .sidebar h5[id*=class-bg][id*=class-fg] a,
+.inverse .sidebar h1[id*=class-bg][id*=class-fg] a,
+.inverse .sidebar h2[id*=class-bg][id*=class-fg] a,
+.inverse .sidebar h3[id*=class-bg][id*=class-fg] a,
+.inverse .sidebar h4[id*=class-bg][id*=class-fg] a,
+.inverse .sidebar h5[id*=class-bg][id*=class-fg] a {
    color: var(--sidebar-select-inverse) !important;
 }
-.sidebar h1[id*=bg] a, .sidebar h2[id*=bg] a, .sidebar h3[id*=bg] a, .sidebar h4[id*=bg] a, .sidebar h5[id*=bg] a {
+.sidebar h1[id*=class-bg] a, .sidebar h2[id*=class-bg] a, .sidebar h3[id*=class-bg] a, .sidebar h4[id*=class-bg] a, .sidebar h5[id*=class-bg] a {
    opacity: 1.0;
 }
-.sidebar :is(h1,h2,h3,h4,h5)[id*=bg]:not([id*=fg]) a {
+.sidebar :is(h1,h2,h3,h4,h5)[id*=class-bg]:not([id*=class-fg]) a {
   /* background-color: #fffc;*/ /* white #FFFCE1;*/
   /* background-image: linear-gradient(to right, #0ffd, #0ffa, #f0f0);*/ /* white #FFFCE1;*/
    opacity: 0.25;
 }
-.inverse .sidebar h1[id*=bg], .inverse .sidebar h2[id*=bg], .inverse .sidebar h3[id*=bg], .inverse .sidebar h4[id*=bg], .inverse .sidebar h5[id*=bg] {
+.inverse .sidebar h1[id*=class-bg], .inverse .sidebar h2[id*=class-bg], .inverse .sidebar h3[id*=class-bg], .inverse .sidebar h4[id*=class-bg], .inverse .sidebar h5[id*=class-bg] {
   /* background-color: var(--inverse-bg); */ /* white #FFFCE1;*/
    background-image: linear-gradient(to right, #0006, #0002, #0000); /* white #FFFCE1;*/
   /* border-left-color: #8836;*/
 }
-.sidebar h1[id*=bg][id*=fg],
-.sidebar h2[id*=bg][id*=fg],
-.sidebar h3[id*=bg][id*=fg],
-.sidebar h4[id*=bg][id*=fg],
-.sidebar h5[id*=bg][id*=fg] {
+.sidebar h1[id*=class-bg][id*=class-fg],
+.sidebar h2[id*=class-bg][id*=class-fg],
+.sidebar h3[id*=class-bg][id*=class-fg],
+.sidebar h4[id*=class-bg][id*=class-fg],
+.sidebar h5[id*=class-bg][id*=class-fg] {
  /* border-image: linear-gradient(to right,var(--sidebar-border),var(--sidebar-border),transparent) 1 0%; */
    border-left-color: var(--sidebar-left-color); /* var(--sidebar-select);*/ /* transparent; var(--accent); #5386;*/
    border-bottom: 1px solid var(--sidebar-border);
@@ -1559,32 +1559,32 @@ html[data-darkreader-scheme="dark"] .sidebar h5 {
   /* background-image: linear-gradient(to right, var(--sidebar-strip), var(--sidebar-strip), var(--sidebar-strip));*/ /* #FFFF, #FFF9, #FFF0 ; white #FFFCE1;*/
    background-image: none;
 }
-.blackout .sidebar h1[id*=bg][id*=fg],
-.blackout .sidebar h2[id*=bg][id*=fg],
-.blackout .sidebar h3[id*=bg][id*=fg],
-.blackout .sidebar h4[id*=bg][id*=fg],
-.blackout .sidebar h5[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h1[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h2[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h3[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h4[id*=bg][id*=fg],
-.inverse:not(.revert) .sidebar h5[id*=bg][id*=fg] {
+.blackout .sidebar h1[id*=class-bg][id*=class-fg],
+.blackout .sidebar h2[id*=class-bg][id*=class-fg],
+.blackout .sidebar h3[id*=class-bg][id*=class-fg],
+.blackout .sidebar h4[id*=class-bg][id*=class-fg],
+.blackout .sidebar h5[id*=class-bg][id*=class-fg],
+.inverse:not(.revert) .sidebar h1[id*=class-bg][id*class-=fg],
+.inverse:not(.revert) .sidebar h2[id*=class-bg][id*class-=fg],
+.inverse:not(.revert) .sidebar h3[id*=class-bg][id*class-=fg],
+.inverse:not(.revert) .sidebar h4[id*=class-bg][id*class-=fg],
+.inverse:not(.revert) .sidebar h5[id*=class-bg][id*class-=fg] {
   /* border-image: linear-gradient(to right,var(--sidebar-border-inverse),var(--sidebar-border-inverse),transparent) 1 0%; */
    border-left-color: var(--sidebar-border-inverse); /* var(--inverse-accent);*/
    border-bottom: 1px solid var(--sidebar-border-inverse);
    border-top: 1px solid var(--sidebar-border-inverse);
    background-image: linear-gradient(to right, var(--sidebar-strip-inverse), var(--sidebar-strip-inverse), var(--sidebar-strip-inverse));
 }
-.remark-slide-content.picsum .sidebar h1[id*=bg][id*=fg],
-.remark-slide-content.picsum .sidebar h2[id*=bg][id*=bg],
-.remark-slide-content.picsum .sidebar h3[id*=bg][id*=fg],
-.remark-slide-content.picsum .sidebar h4[id*=bg][id*=fg],
-.remark-slide-content.picsum .sidebar h5[id*=bg][id*=fg],
-.remark-slide-content[style*=background] .sidebar h1[id*=bg][id*=fg],
-.remark-slide-content[style*=background] .sidebar h2[id*=bg][id*=bg],
-.remark-slide-content[style*=background] .sidebar h3[id*=bg][id*=fg],
-.remark-slide-content[style*=background] .sidebar h4[id*=bg][id*=fg],
-.remark-slide-content[style*=background] .sidebar h5[id*=bg][id*=fg] {
+.remark-slide-content.picsum .sidebar h1[id*=class-bg][id*=class-fg],
+.remark-slide-content.picsum .sidebar h2[id*=class-bg][id*=class-bg],
+.remark-slide-content.picsum .sidebar h3[id*=class-bg][id*=class-fg],
+.remark-slide-content.picsum .sidebar h4[id*=class-bg][id*=class-fg],
+.remark-slide-content.picsum .sidebar h5[id*=class-bg][id*=class-fg],
+.remark-slide-content[style*=background] .sidebar h1[id*=class-bg][id*=class-fg],
+.remark-slide-content[style*=background] .sidebar h2[id*=class-bg][id*=class-bg],
+.remark-slide-content[style*=background] .sidebar h3[id*=class-bg][id*=class-fg],
+.remark-slide-content[style*=background] .sidebar h4[id*=class-bg][id*=class-fg],
+.remark-slide-content[style*=background] .sidebar h5[id*=class-bg][id*=class-fg] {
    background-image: none;
 }
 .remark-slide-content[style*=background] .sidebar,
@@ -2416,7 +2416,7 @@ a[href="#fn"] .hovertext:before {
    font-family: var(--font-condensed);
    font-size: var(--pointsize);
 }
-[id*=bg][id*=fg] .hovertext:before {
+[id*=class-bg][id*=class-fg] .hovertext:before {
    left: calc(var(--sidebar) + var(--gap) / 2);
    top: 0.2em;
    font-size: 130%;
@@ -2466,19 +2466,19 @@ a[href="#fn"] .hovertext:before {
    box-shadow: none;
 }
 .sidebar.narrow:not(:hover):not(.hovered) a,
-.sidebar.narrow:not(:hover):not(.hovered) *[id*="bg"][id*="fg"] a {
+.sidebar.narrow:not(:hover):not(.hovered) *[id*="class-bg"][id*="class-fg"] a {
    color: var(--light) !important;
 }
-.sidebar.narrow:not(:hover):not(.hovered) *[id*=bg][id*=fg] {
+.sidebar.narrow:not(:hover):not(.hovered) *[id*=class-bg][id*=class-fg] {
    border-left-color: transparent; /* var(--light);*/ /* var(--sidebar-select);*/ /* transparent; var(--accent); #5386;*/
    border-bottom-color: transparent; /* var(--light);*/
    border-top-color: transparent; /* var(--light);*/
 }
 .inverse:not(.revert) .sidebar.narrow:not(:hover):not(.hovered) a,
-.inverse:not(.revert) .sidebar.narrow:not(:hover):not(.hovered) *[id*="bg"][id*="fg"] a {
+.inverse:not(.revert) .sidebar.narrow:not(:hover):not(.hovered) *[id*="class-bg"][id*="class-fg"] a {
    color: var(--dark) !important;
 }
-.inverse:not(.revert) .sidebar.narrow:not(:hover):not(.hovered) *[id*=bg][id*=fg] {
+.inverse:not(.revert) .sidebar.narrow:not(:hover):not(.hovered) *[id*=class-bg][id*=class-fg] {
    border-left-color: var(--dark); /* var(--sidebar-select);*/ /* transparent; var(--accent); #5386;*/
    border-bottom-color: var(--dark);
    border-top-color: var(--dark);
@@ -2765,10 +2765,10 @@ blockquote p:last-of-type {
    }
 }
 
-.remark-slide-content.focus .outline h1[id*=fg][id*=bg] ~ h2,
-.remark-slide-content.focus .outline h2[id*=fg][id*=bg] ~ h3,
-.remark-slide-content.focus .outline h3[id*=fg][id*=bg] ~ h4,
-.remark-slide-content.focus .outline h4[id*=fg][id*=bg] ~ h5 {
+.remark-slide-content.focus .outline h1[id*=class-fg][id*=class-bg] ~ h2,
+.remark-slide-content.focus .outline h2[id*=class-fg][id*=class-bg] ~ h3,
+.remark-slide-content.focus .outline h3[id*=class-fg][id*=class-bg] ~ h4,
+.remark-slide-content.focus .outline h4[id*=class-fg][id*=class-bg] ~ h5 {
    display: none;
 }
 .remark-slide-content:not([id*=hiddentoc]) .outline *[id*=hiddentoc] {
